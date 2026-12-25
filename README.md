@@ -40,3 +40,9 @@ npm run build     # 產生 dist/index.html（可直接用瀏覽器開啟）
 - GitHub Pages 為公開網站，**請勿放入真實廠區資料或機敏資訊**；政府內部使用請部署到機關核准的內部主機。
 - Workflow 使用 `actions/*` 官方 action 的主版本標籤；正式環境建議改為釘選 commit SHA，並定期檢查是否有新版。
 - 匯入的 JSON／Excel 視為不受信任輸入，已做大小、列數、欄位型別與範圍驗證。
+
+## 授權 / License
+
+本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator: HHHuang.
