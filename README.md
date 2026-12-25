@@ -41,6 +41,13 @@ npm run build     # 產生 dist/index.html（可直接用瀏覽器開啟）
 - Workflow 使用 `actions/*` 官方 action 的主版本標籤；正式環境建議改為釘選 commit SHA，並定期檢查是否有新版。
 - 匯入的 JSON／Excel 視為不受信任輸入，已做大小、列數、欄位型別與範圍驗證。
 
+## Telegram 查詢與推播範例
+
+[`telegram/`](telegram/) 提供標準函式庫 Python Bot 範例：`/status`、`/model`、`/calc` 指令查詢網站／本機模型檔狀態與模型檔變更訂閱推播（平台無後端 API，不連接設備）。token 只走環境變數、chat id 白名單，詳見 [telegram/README.md](telegram/README.md)。
+
+### Telegram query & push example
+
+[`telegram/`](telegram/) contains a standard-library Python bot example: `/status`, `/model`, `/calc` queries for site/local model-file status plus model-file-change subscription pushes (no backend API; no equipment connection). Token via environment only, chat-ID allow-list; see [telegram/README.md](telegram/README.md).
 ## 授權 / License
 
 本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
