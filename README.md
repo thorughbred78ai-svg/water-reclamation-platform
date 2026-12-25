@@ -46,3 +46,13 @@ npm run build     # 產生 dist/index.html（可直接用瀏覽器開啟）
 本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator: HHHuang.
+
+## AI Agent / Skill / MCP
+
+- **Skill**：[SKILL.md](SKILL.md) — AI agent 操作指南（觸發情境、建置方式、engine 程式介面、限制與安全）。本專案無後端與 HTTP API，計算在本機以 `src/engine.js`（Node）或瀏覽器執行；預設為示範數據，結果須專業人員覆核。
+- **API**：[docs/API.md](docs/API.md) — 依實際 engine 盤點的函式表、模型結構、回傳格式與範例。
+- **MCP**：本專案**未內建 MCP server**；建議 tool 映射與 Node engine wrapper 範例見 [mcp/README.md](mcp/README.md)。
+
+- **Skill**: [SKILL.md](SKILL.md) — AI agent operating guide (triggers, build, engine programmatic interface, limitations & safety). No backend or HTTP API; computation runs locally via `src/engine.js` (Node) or in the browser. Demo data by default; results require professional review.
+- **API**: [docs/API.md](docs/API.md) — function table, model schema, result formats and examples inventoried from the actual engine.
+- **MCP**: no built-in MCP server; see [mcp/README.md](mcp/README.md) for a suggested tool mapping and wrapper example.
