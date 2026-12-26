@@ -1,3 +1,17 @@
+# Water Reclamation Platform — Mass balance for reuse plants
+
+> **Pain point:** Reclaimed-water plants need integrated quality and quantity views. This simulates mass balance across the treatment and reuse process.
+
+[English](#english) | [繁體中文](#zh-tw)
+
+**One-line install:** `git clone https://github.com/thorughbred78ai-svg/water-reclamation-platform && cd water-reclamation-platform && npm install && npm test`
+
+**Ecosystem:** [Taiwan GIS AI](https://github.com/thorughbred78ai-svg/taiwan-gis-ai) · [Gov Data MCP](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp) · [Showcase](https://thorughbred78ai-svg.github.io/)
+
+---
+
+<a id="zh-tw"></a>
+
 # water-reclamation-platform
 
 # 水資源回收中心整合平台
