@@ -1,5 +1,7 @@
 # Water Reclamation Platform — Mass balance for reuse plants
 
+<a id="english"></a>
+
 > **Pain point:** Reclaimed-water plants need integrated quality and quantity views. This simulates mass balance across the treatment and reuse process.
 
 [English](#english) | [繁體中文](#zh-tw)
