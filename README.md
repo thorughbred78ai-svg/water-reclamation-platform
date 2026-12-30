@@ -10,6 +10,8 @@
 
 **Ecosystem:** [Taiwan GIS AI](https://github.com/thorughbred78ai-svg/taiwan-gis-ai) · [Gov Data MCP](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp) · [Showcase](https://thorughbred78ai-svg.github.io/)
 
+![Screenshot](docs/screenshot.png)
+
 ---
 
 <a id="zh-tw"></a>
