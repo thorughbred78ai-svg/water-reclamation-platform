@@ -81,3 +81,6 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator:
 - **Skill**: [SKILL.md](SKILL.md) — AI agent operating guide (triggers, build, engine programmatic interface, limitations & safety). No backend or HTTP API; computation runs locally via `src/engine.js` (Node) or in the browser. Demo data by default; results require professional review.
 - **API**: [docs/API.md](docs/API.md) — function table, model schema, result formats and examples inventoried from the actual engine.
 - **MCP**: no built-in MCP server; see [mcp/README.md](mcp/README.md) for a suggested tool mapping and wrapper example.
+
+
+Dual-licensed under MIT OR Apache-2.0; see `LICENSE` and `LICENSE-APACHE`. 本專案採 MIT OR Apache-2.0 雙授權。
